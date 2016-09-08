@@ -1,4 +1,4 @@
-# How to Connect Pycharm to Debug a Remote Docker Container Using the Containers Remote Interpreter on BSD
+# How to Connect Pycharm to Debug a Remote Docker Container Using the Containers Remote Interpreter in BSD
 
 ## Solution #1 (and simpler)
 
